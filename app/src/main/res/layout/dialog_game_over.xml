@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:layout_width="300dp"
+    android:layout_height="wrap_content"
+    android:background="@drawable/dialog_background"
+    android:gravity="center"
+    android:elevation="8dp">
+
+    <!-- Title -->
+    <TextView
+        android:id="@+id/gameOverTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Out of Lives!"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#FF3B30"
+        android:paddingBottom="12dp" />
+
+    <!-- Message -->
+    <TextView
+        android:id="@+id/gameOverMessage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="What do you want to do?"
+        android:textSize="16sp"
+        android:textColor="#333333"
+        android:paddingBottom="24dp" />
+
+    <!-- Buy Life Button -->
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/buyLifeButtonDialog"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="💖 Buy 1 Life (5 Coins)"
+        android:textSize="16sp"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="12dp"
+        android:stateListAnimator="@null"
+        android:background="@drawable/btn_rounded_green" />
+
+    <!-- Watch Ad Button -->
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/watchAdButtonDialog"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="🎬 Watch Ad"
+        android:textSize="16sp"
+        android:textColor="#FFFFFF"
+        android:layout_marginBottom="12dp"
+        android:stateListAnimator="@null"
+        android:background="@drawable/btn_rounded_blue" />
+
+    <!-- End Game Button -->
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/endGameButtonDialog"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:text="🏁 End Game"
+        android:textSize="16sp"
+        android:textColor="#FFFFFF"
+        android:stateListAnimator="@null"
+        android:background="@drawable/btn_rounded_red" />
+
+</LinearLayout>

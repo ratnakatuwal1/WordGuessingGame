@@ -1,0 +1,603 @@
+
+[
+  {
+    "id": 1,
+    "sentence": "I have cities, but no houses, forests, but no trees, and water, but no fish. What am I?",
+    "answer": "MAP",
+    "hint": "You use this to find your way."
+  },
+  {
+    "id": 2,
+    "sentence": "What has an eye, but cannot see?",
+    "answer": "NEEDLE",
+    "hint": "It's used for sewing."
+  },
+  {
+    "id": 3,
+    "sentence": "What has to be broken before you can use it?",
+    "answer": "EGG",
+    "hint": "You eat it for breakfast."
+  },
+  {
+    "id": 4,
+    "sentence": "What is full of holes but still holds water?",
+    "answer": "SPONGE",
+    "hint": "Used for cleaning."
+  },
+  {
+    "id": 5,
+    "sentence": "What question can you never answer yes to?",
+    "answer": "ARE YOU ASLEEP YET",
+    "hint": "Think about the state of being."
+  },
+  {
+    "id": 6,
+    "sentence": "What is always in front of you but can’t be seen?",
+    "answer": "FUTURE",
+    "hint": "Tomorrow is part of it."
+  },
+  {
+    "id": 7,
+    "sentence": "What has one head, one foot and four legs?",
+    "answer": "BED",
+    "hint": "You sleep on it."
+  },
+  {
+    "id": 8,
+    "sentence": "What can you catch, but not throw?",
+    "answer": "COLD",
+    "hint": "It makes you sneeze."
+  },
+  {
+    "id": 9,
+    "sentence": "What kind of band never plays music?",
+    "answer": "RUBBER BAND",
+    "hint": "It's stretchy."
+  },
+  {
+    "id": 10,
+    "sentence": "What has many teeth, but cannot bite?",
+    "answer": "COMB",
+    "hint": "You use it on your hair."
+  },
+  {
+    "id": 11,
+    "sentence": "What has words, but never speaks?",
+    "answer": "BOOK",
+    "hint": "You read it."
+  },
+  {
+    "id": 12,
+    "sentence": "What has a thumb and four fingers, but is not a hand?",
+    "answer": "GLOVE",
+    "hint": "You wear it in winter."
+  },
+  {
+    "id": 13,
+    "sentence": "What has a neck without a head?",
+    "answer": "BOTTLE",
+    "hint": "You drink from it."
+  },
+  {
+    "id": 14,
+    "sentence": "What is it that lives if it is fed, and dies if you give it a drink?",
+    "answer": "FIRE",
+    "hint": "It's hot."
+  },
+  {
+    "id": 15,
+    "sentence": "What gets bigger when more is taken away?",
+    "answer": "HOLE",
+    "hint": "You can dig it."
+  },
+  {
+    "id": 16,
+    "sentence": "I’m tall when I’m young, and I’m short when I’m old. What am I?",
+    "answer": "CANDLE",
+    "hint": "It has a wick."
+  },
+  {
+    "id": 17,
+    "sentence": "What is so fragile that saying its name breaks it?",
+    "answer": "SILENCE",
+    "hint": "The absence of sound."
+  },
+  {
+    "id": 18,
+    "sentence": "What goes up but never comes down?",
+    "answer": "AGE",
+    "hint": "It's just a number."
+  },
+  {
+    "id": 19,
+    "sentence": "A man who was outside in the rain without an umbrella or hat didn’t get a single hair on his head wet. Why?",
+    "answer": "HE WAS BALD",
+    "hint": "He has no hair."
+  },
+  {
+    "id": 20,
+    "sentence": "What belongs to you, but other people use it more than you do?",
+    "answer": "YOUR NAME",
+    "hint": "People call you by it."
+  },
+  {
+    "id": 21,
+    "sentence": "The more of this there is, the less you see. What is it?",
+    "answer": "DARKNESS",
+    "hint": "The opposite of light."
+  },
+  {
+    "id": 22,
+    "sentence": "What has many keys but can’t open a single lock?",
+    "answer": "PIANO",
+    "hint": "It's a musical instrument."
+  },
+  {
+    "id": 23,
+    "sentence": "What can travel all around the world without leaving its corner?",
+    "answer": "STAMP",
+    "hint": "You put it on an envelope."
+  },
+  {
+    "id": 24,
+    "sentence": "What has a bottom at the top?",
+    "answer": "LEGS",
+    "hint": "You use them to walk."
+  },
+  {
+    "id": 25,
+    "sentence": "What building has the most stories?",
+    "answer": "LIBRARY",
+    "hint": "It's full of books."
+  },
+  {
+    "id": 26,
+    "sentence": "What has 13 hearts, but no other organs?",
+    "answer": "DECK OF CARDS",
+    "hint": "You play games with it."
+  },
+  {
+    "id": 27,
+    "sentence": "I am an odd number. Take away a letter and I become even. What number am I?",
+    "answer": "SEVEN",
+    "hint": "It's a prime number."
+  },
+  {
+    "id": 28,
+    "sentence": "What is cut on a table, but is never eaten?",
+    "answer": "DECK OF CARDS",
+    "hint": "Think about shuffling."
+  },
+  {
+    "id": 29,
+    "sentence": "What has to be broken before you can eat it?",
+    "answer": "NUT",
+    "hint": "A squirrel's favorite food."
+  },
+  {
+    "id": 30,
+    "sentence": "What is always on its way but never arrives?",
+    "answer": "TOMORROW",
+    "hint": "It's always a day away."
+  },
+  {
+    "id": 31,
+    "sentence": "What has a face and two hands but no arms or legs?",
+    "answer": "CLOCK",
+    "hint": "It tells you something."
+  },
+  {
+    "id": 32,
+    "sentence": "What five-letter word becomes shorter when you add two letters to it?",
+    "answer": "SHORT",
+    "hint": "The word itself."
+  },
+  {
+    "id": 33,
+    "sentence": "What begins with an E and ends with an E but only has one letter?",
+    "answer": "ENVELOPE",
+    "hint": "It carries mail."
+  },
+  {
+    "id": 34,
+    "sentence": "What is full of keys but opens no doors?",
+    "answer": "KEYBOARD",
+    "hint": "You type on it."
+  },
+  {
+    "id": 35,
+    "sentence": "What gets wet while drying?",
+    "answer": "TOWEL",
+    "hint": "You use it after a shower."
+  },
+  {
+    "id": 36,
+    "sentence": "What can you hold in your left hand but not in your right?",
+    "answer": "YOUR RIGHT ELBOW",
+    "hint": "Anatomical impossibility."
+  },
+  {
+    "id": 37,
+    "sentence": "Where does today come before yesterday?",
+    "answer": "DICTIONARY",
+    "hint": "It's a book of words."
+  },
+  {
+    "id": 38,
+    "sentence": "What invention lets you look right through a wall?",
+    "answer": "WINDOW",
+    "hint": "It's made of glass."
+  },
+  {
+    "id": 39,
+    "sentence": "What is at the end of a rainbow?",
+    "answer": "W",
+    "hint": "The last letter."
+  },
+  {
+    "id": 40,
+    "sentence": "What has a soft bed but never sleeps, a running mouth but never speaks?",
+    "answer": "RIVER",
+    "hint": "It flows."
+  },
+  {
+    "id": 41,
+    "sentence": "I have no voice, but I can tell you all the stories in the world. What am I?",
+    "answer": "BOOK",
+    "hint": "You can find me in a library."
+  },
+  {
+    "id": 42,
+    "sentence": "I am taken from a mine, and shut up in a wooden case, from which I am never released, and yet I am used by almost everybody. What am I?",
+    "answer": "PENCIL LEAD",
+    "hint": "Used for writing."
+  },
+  {
+    "id": 43,
+    "sentence": "What has a neck but no head, a body but no legs?",
+    "answer": "GUITAR",
+    "hint": "A musical instrument with strings."
+  },
+  {
+    "id": 44,
+    "sentence": "You see a boat filled with people. It has not sunk, but when you look again you don’t see a single person on the boat. Why?",
+    "answer": "THEY WERE ALL MARRIED",
+    "hint": "Think about relationships."
+  },
+  {
+    "id": 45,
+    "sentence": "What is light as a feather, but even the world’s strongest man couldn’t hold it for more than a minute?",
+    "answer": "BREATH",
+    "hint": "You do it all the time."
+  },
+  {
+    "id": 46,
+    "sentence": "I can be cracked, made, told, and played. What am I?",
+    "answer": "JOKE",
+    "hint": "It makes you laugh."
+  },
+  {
+    "id": 47,
+    "sentence": "I have branches, but no fruit, trunk or leaves. What am I?",
+    "answer": "BANK",
+    "hint": "It deals with money."
+  },
+  {
+    "id": 48,
+    "sentence": "What can fill a room but takes up no space?",
+    "answer": "LIGHT",
+    "hint": "The opposite of darkness."
+  },
+  {
+    "id": 49,
+    "sentence": "If you drop me I’m sure to crack, but give me a smile and I’ll always smile back. What am I?",
+    "answer": "MIRROR",
+    "hint": "It shows your reflection."
+  },
+  {
+    "id": 50,
+    "sentence": "What goes through cities and fields, but never moves?",
+    "answer": "ROAD",
+    "hint": "You travel on it."
+  },
+  {
+    "id": 51,
+    "sentence": "What can you break, even if you never pick it up or touch it?",
+    "answer": "PROMISE",
+    "hint": "It's a commitment."
+  },
+  {
+    "id": 52,
+    "sentence": "What comes down but never goes up?",
+    "answer": "RAIN",
+    "hint": "It falls from the sky."
+  },
+  {
+    "id": 53,
+    "sentence": "I have keys but open no locks. I have space but no room. You can enter, but you can’t go outside. What am I?",
+    "answer": "KEYBOARD",
+    "hint": "You use it to type."
+  },
+  {
+    "id": 54,
+    "sentence": "The more you take, the more you leave behind. What am I?",
+    "answer": "FOOTSTEPS",
+    "hint": "You make them while walking."
+  },
+  {
+    "id": 55,
+    "sentence": "What has an end but no beginning, a home but no family, and a space you can enter but never leave?",
+    "answer": "STORY",
+    "hint": "It’s written or told."
+  },
+  {
+    "id": 56,
+    "sentence": "I speak without a mouth and hear without ears. I have nobody, but I come alive with wind. What am I?",
+    "answer": "ECHO",
+    "hint": "It repeats sound."
+  },
+  {
+    "id": 57,
+    "sentence": "What can fill your hands but cannot be held?",
+    "answer": "WATER",
+    "hint": "It flows."
+  },
+  {
+    "id": 58,
+    "sentence": "I fly without wings. I cry without eyes. Wherever I go, darkness flies. What am I?",
+    "answer": "CLOUD",
+    "hint": "It moves in the sky."
+  },
+  {
+    "id": 59,
+    "sentence": "What has four wheels and flies?",
+    "answer": "GARBAGE TRUCK",
+    "hint": "It collects trash."
+  },
+  {
+    "id": 60,
+    "sentence": "What is easy to lift but hard to throw?",
+    "answer": "FEATHER",
+    "hint": "It's very light."
+  },
+  {
+    "id": 61,
+    "sentence": "What has cities, but no people, rivers, but no water, and forests, but no trees?",
+    "answer": "MAP",
+    "hint": "You use it to navigate."
+  },
+  {
+    "id": 62,
+    "sentence": "What gets sharper the more you use it?",
+    "answer": "BRAIN",
+    "hint": "It’s your thinking tool."
+  },
+  {
+    "id": 63,
+    "sentence": "I am not alive, but I grow. I don’t have lungs, but I need air. What am I?",
+    "answer": "FIRE",
+    "hint": "It’s hot and bright."
+  },
+  {
+    "id": 64,
+    "sentence": "I can be long or short; I can be grown or bought; I can be painted or left bare. What am I?",
+    "answer": "NAIL",
+    "hint": "You find it on fingers and toes."
+  },
+  {
+    "id": 65,
+    "sentence": "What has one eye but cannot see?",
+    "answer": "NEEDLE",
+    "hint": "Used for sewing."
+  },
+  {
+    "id": 66,
+    "sentence": "What begins with T, ends with T, and has T in it?",
+    "answer": "TEAPOT",
+    "hint": "You pour something hot from it."
+  },
+  {
+    "id": 67,
+    "sentence": "I am always hungry and will die if not fed, but whatever I touch will soon turn red. What am I?",
+    "answer": "FIRE",
+    "hint": "It burns things."
+  },
+  {
+    "id": 68,
+    "sentence": "What has hands but cannot clap?",
+    "answer": "CLOCK",
+    "hint": "It tells the time."
+  },
+  {
+    "id": 69,
+    "sentence": "I can run but never walk, have a mouth but never talk, have a bed but never sleep. What am I?",
+    "answer": "RIVER",
+    "hint": "It flows."
+  },
+  {
+    "id": 70,
+    "sentence": "The more you take away from me, the bigger I get. What am I?",
+    "answer": "HOLE",
+    "hint": "You dig it."
+  },
+  {
+    "id": 71,
+    "sentence": "I’m light as a feather, yet the strongest man cannot hold me for long. What am I?",
+    "answer": "BREATH",
+    "hint": "You do it all the time."
+  },
+  {
+    "id": 72,
+    "sentence": "I’m tall when I’m young, and short when I’m old. What am I?",
+    "answer": "CANDLE",
+    "hint": "It burns down over time."
+  },
+  {
+    "id": 73,
+    "sentence": "What has teeth but cannot bite?",
+    "answer": "COMB",
+    "hint": "Used for hair."
+  },
+  {
+    "id": 74,
+    "sentence": "What has a heart that doesn’t beat?",
+    "answer": "ARTICHOKE",
+    "hint": "A vegetable."
+  },
+  {
+    "id": 75,
+    "sentence": "What has a ring but no finger?",
+    "answer": "TELEPHONE",
+    "hint": "It can make calls."
+  },
+  {
+    "id": 76,
+    "sentence": "What can be caught but never thrown?",
+    "answer": "COLD",
+    "hint": "It makes you sneeze."
+  },
+  {
+    "id": 77,
+    "sentence": "What gets wetter as it dries?",
+    "answer": "TOWEL",
+    "hint": "Used after a shower."
+  },
+  {
+    "id": 78,
+    "sentence": "I’m full of keys but I cannot open doors. What am I?",
+    "answer": "PIANO",
+    "hint": "You play music on it."
+  },
+  {
+    "id": 79,
+    "sentence": "What goes up but never comes down?",
+    "answer": "AGE",
+    "hint": "It’s a number everyone has."
+  },
+  {
+    "id": 80,
+    "sentence": "What can travel around the world while staying in a corner?",
+    "answer": "STAMP",
+    "hint": "Used on envelopes."
+  },
+  {
+    "id": 81,
+    "sentence": "What has a spine but no bones?",
+    "answer": "BOOK",
+    "hint": "You read it."
+  },
+  {
+    "id": 82,
+    "sentence": "What has a thumb and four fingers but is not a hand?",
+    "answer": "GLOVE",
+    "hint": "You wear it on your hand."
+  },
+  {
+    "id": 83,
+    "sentence": "What has 13 hearts but no other organs?",
+    "answer": "DECK OF CARDS",
+    "hint": "You play games with it."
+  },
+  {
+    "id": 84,
+    "sentence": "I’m tall when I’m young and short when I’m old. What am I?",
+    "answer": "CANDLE",
+    "hint": "It burns over time."
+  },
+  {
+    "id": 85,
+    "sentence": "I have a neck but no head, two arms but no hands. What am I?",
+    "answer": "SHIRT",
+    "hint": "You wear it."
+  },
+  {
+    "id": 86,
+    "sentence": "What has legs but doesn’t walk?",
+    "answer": "TABLE",
+    "hint": "You place things on it."
+  },
+  {
+    "id": 87,
+    "sentence": "What can you catch but not see?",
+    "answer": "COLD",
+    "hint": "It makes you sneeze."
+  },
+  {
+    "id": 88,
+    "sentence": "What has a bottom at the top?",
+    "answer": "LEGS",
+    "hint": "You use them to walk."
+  },
+  {
+    "id": 89,
+    "sentence": "What building has the most stories?",
+    "answer": "LIBRARY",
+    "hint": "It’s full of books."
+  },
+  {
+    "id": 90,
+    "sentence": "What has a head, a tail, is brown, and has no legs?",
+    "answer": "COIN",
+    "hint": "You use it for money."
+  },
+  {
+    "id": 91,
+    "sentence": "What comes once in a minute, twice in a moment, but never in a thousand years?",
+    "answer": "LETTER M",
+    "hint": "Think alphabet."
+  },
+  {
+    "id": 92,
+    "sentence": "What has an ear but cannot hear?",
+    "answer": "CORN",
+    "hint": "You eat it."
+  },
+  {
+    "id": 93,
+    "sentence": "What is always coming but never arrives?",
+    "answer": "TOMORROW",
+    "hint": "It’s a day away."
+  },
+  {
+    "id": 94,
+    "sentence": "What can be cracked, made, told, and played?",
+    "answer": "JOKE",
+    "hint": "It makes people laugh."
+  },
+  {
+    "id": 95,
+    "sentence": "What goes through cities and fields but never moves?",
+    "answer": "ROAD",
+    "hint": "You travel on it."
+  },
+  {
+    "id": 96,
+    "sentence": "What has many teeth but cannot bite?",
+    "answer": "COMB",
+    "hint": "Used on hair."
+  },
+  {
+    "id": 97,
+    "sentence": "What belongs to you but others use it more than you do?",
+    "answer": "YOUR NAME",
+    "hint": "People call you by it."
+  },
+  {
+    "id": 98,
+    "sentence": "What can you keep after giving it to someone?",
+    "answer": "YOUR WORD",
+    "hint": "It’s a promise."
+  },
+  {
+    "id": 99,
+    "sentence": "What has a face and two hands but no arms or legs?",
+    "answer": "CLOCK",
+    "hint": "It tells the time."
+  },
+  {
+    "id": 100,
+    "sentence": "What invention lets you look right through a wall?",
+    "answer": "WINDOW",
+    "hint": "Made of glass."
+  }
+]
